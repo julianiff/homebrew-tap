@@ -1,25 +1,25 @@
 class Teer < Formula
   desc "teer: the essence of every revision. Semantic code review in Neovim."
   homepage "https://github.com/julianiff/teer"
-  version "0.7.0"
+  version "0.8.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/julianiff/teer/releases/download/v0.7.0/teer-aarch64-apple-darwin.tar.xz"
-      sha256 "57a4719ac94c078369e0a291ac9113606b8eb751c859d2d5379e277b71e1f72b"
+      url "https://github.com/julianiff/teer/releases/download/v0.8.0/teer-aarch64-apple-darwin.tar.xz"
+      sha256 "2cdcf3fd236c37eced3876ef05544b528a6ac3c6f38acebc1faeb89b0a3323d8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/julianiff/teer/releases/download/v0.7.0/teer-x86_64-apple-darwin.tar.xz"
-      sha256 "6922f22d3d5d691cb611b7a2e01fff73c7d2482ec5fb21698d50786c34cfb07f"
+      url "https://github.com/julianiff/teer/releases/download/v0.8.0/teer-x86_64-apple-darwin.tar.xz"
+      sha256 "27d155fd2fde84fdb856b6db2081e6eb143ca6afe171a5e1b4bc9d76f89251e3"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/julianiff/teer/releases/download/v0.7.0/teer-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4b6887a4609a71546dcab327b181a807baff010cc702186b7a42935b16b37b8b"
+      url "https://github.com/julianiff/teer/releases/download/v0.8.0/teer-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "7aacf6b0a3308ace9231b444d8e6cfc8bcc1dbe0a1136d117b272534e9ff9288"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/julianiff/teer/releases/download/v0.7.0/teer-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "529639974b82382b19a224dd21ec90b97a11f9965f726b109b756cb6b672508b"
+      url "https://github.com/julianiff/teer/releases/download/v0.8.0/teer-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "fbf66aef69074b188726c463a2f5aa687cd163ccdf547f93b30dc1353345b3c8"
     end
   end
   license "Apache-2.0"
